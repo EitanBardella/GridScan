@@ -1,0 +1,3 @@
+tags:
+  visual:
+    skip: "Capturas de revisión (Windows). Regenerar con: flutter test test/visual --run-skipped --update-goldens"

@@ -1,0 +1,326 @@
+<!DOCTYPE html><html class="h-full bg-background" lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><title>DocScan V2</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#2563eb", "secondary-fixed-dim": "#4cd7f6", "background": "#f8f9fa", "on-surface-variant": "#434655", "surface-container": "#edeeef", "on-secondary-container": "#006172", "secondary": "#00687a", "primary-fixed-dim": "#b4c5ff", "primary-fixed": "#dbe1ff", "on-secondary": "#ffffff", "secondary-container": "#57dffe", "outline": "#737686", "on-primary-container": "#eeefff", "on-error-container": "#93000a", "secondary-fixed": "#acedff", "inverse-surface": "#2e3132", "tertiary-container": "#bc4800", "on-primary-fixed": "#00174b", "error": "#ba1a1a", "on-secondary-fixed": "#001f26", "on-tertiary-container": "#ffede6", "surface-container-high": "#e7e8e9", "on-background": "#191c1d", "inverse-primary": "#b4c5ff", "surface-container-highest": "#e1e3e4", "tertiary-fixed": "#ffdbcd", "on-tertiary": "#ffffff", "on-primary-fixed-variant": "#003ea8", "tertiary": "#943700", "error-container": "#ffdad6", "on-tertiary-fixed-variant": "#7d2d00", "on-tertiary-fixed": "#360f00", "primary": "#004ac6", "outline-variant": "#c3c6d7", "surface": "#f8f9fa", "on-secondary-fixed-variant": "#004e5c", "surface-bright": "#f8f9fa", "surface-variant": "#e1e3e4", "on-primary": "#ffffff", "on-surface": "#191c1d", "inverse-on-surface": "#f0f1f2", "surface-container-low": "#f3f4f5", "tertiary-fixed-dim": "#ffb596", "surface-tint": "#0053db", "surface-container-lowest": "#ffffff", "surface-dim": "#d9dadb", "on-error": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin": "1rem", "space-md": "1rem", "gutter": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2rem", "space-lg": "1.5rem" }, fontFamily: { "headline-lg": ["Inter"], "display-sm-mobile": ["Inter"], "label-lg": ["Inter"], "headline-md": ["Inter"], "headline-sm": ["Inter"], "label-sm": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], "body-sm": ["Inter"], "display-sm": ["Inter"], "body-lg": ["Inter"] }, fontSize: { "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "display-sm-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "display-sm": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface min-h-full flex flex-col relative antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-[0_4px_12px_rgba(0,74,198,0.25)]"><span class="material-symbols-outlined text-[22px]">document_scanner</span></div><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">DocScan</span><span class="font-label-sm text-label-sm text-primary font-bold px-1.5 py-0.5 rounded-full bg-primary-fixed leading-none">V2</span></div><div class="flex items-center gap-1 mt-0.5"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5"><span class="material-symbols-outlined text-[13px] text-secondary">cloud_done</span> Sincronizado</span></div></div></div><div class="flex items-center gap-space-sm"><button aria-label="Buscar" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-[0_2px_6px_rgba(0,74,198,0.2)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin pb-6 gap-space-lg">
+<!-- Search & Title Bar -->
+<div class="flex flex-col gap-space-sm pt-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Herramientas</h1>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-semibold">12 PRO</span>
+</div>
+<button class="w-9 h-9 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+<!-- Tactile Search Pill -->
+<div class="relative flex items-center w-full">
+<span class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-[20px] pointer-events-none">search</span>
+<input class="w-full h-11 pl-10 pr-10 rounded-full bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-md text-body-md shadow-[0_2px_12px_rgba(15,23,42,0.04)] focus:outline-none focus:ring-2 focus:ring-primary transition-all duration-200" id="toolSearchInput" placeholder="Buscar 12 herramientas..." type="text">
+<button class="hidden absolute right-3 w-6 h-6 rounded-full bg-surface-container text-on-surface-variant items-center justify-center text-[14px]" id="clearSearchBtn">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</div>
+<!-- Featured Bento Tiles (Top Hero Pair) -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant tracking-wider uppercase">Destacadas</span>
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-primary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-ping"></span>
+        IA V2.4 Activa
+      </span>
+</div>
+<!-- Hero Card 1: Escanear Documento -->
+<div class="tool-item group relative overflow-hidden rounded-2xl bg-surface-container-lowest p-space-md shadow-[0_12px_32px_rgba(37,99,235,0.08)] active:scale-[0.98] transition-all duration-200 cursor-pointer">
+<div class="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-primary-fixed/40 blur-2xl pointer-events-none"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/5 via-transparent to-secondary-container/10 pointer-events-none"></div>
+<div class="relative flex flex-col gap-space-sm z-10">
+<div class="flex items-start justify-between">
+<div class="w-13 h-13 p-3 rounded-2xl bg-gradient-to-br from-primary to-primary-container text-on-primary shadow-[0_8px_20px_rgba(0,74,198,0.32)] flex items-center justify-center">
+<span class="material-symbols-outlined text-[30px]" style="font-variation-settings: 'FILL' 1;">document_scanner</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-primary text-on-primary font-semibold shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+              Rápido
+            </span>
+</div>
+</div>
+<div class="flex flex-col mt-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight flex items-center gap-1.5">
+            Escanear Documento
+            <span class="material-symbols-outlined text-primary text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Detección automática con IA en tiempo real y recorte inteligente multi-página.</p>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-surface-container font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[13px] text-secondary">hdr_auto</span> Auto-enfoque
+          </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-surface-container font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[13px] text-primary">filter_vintage</span> Filtro HD
+          </span>
+</div>
+</div>
+</div>
+<!-- Hero Card 2: Extraer Texto (OCR) -->
+<div class="tool-item group relative overflow-hidden rounded-2xl bg-surface-container-lowest p-space-md shadow-[0_10px_28px_rgba(0,104,122,0.07)] active:scale-[0.98] transition-all duration-200 cursor-pointer">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-secondary-fixed/50 blur-2xl pointer-events-none"></div>
+<div class="absolute inset-0 bg-gradient-to-br from-secondary-container/15 via-transparent to-primary/5 pointer-events-none"></div>
+<div class="relative flex flex-col gap-space-sm z-10">
+<div class="flex items-start justify-between">
+<div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-secondary to-secondary-container text-on-secondary shadow-[0_8px_18px_rgba(0,104,122,0.28)] flex items-center justify-center">
+<span class="material-symbols-outlined text-[26px]">text_fields</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-secondary">verified</span>
+            99.8% Precisión
+          </span>
+</div>
+<div class="flex flex-col mt-0.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight flex items-center gap-1.5">
+            Extraer Texto (OCR)
+            <span class="material-symbols-outlined text-secondary text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Reconocimiento inteligente de texto a TXT, Word (.docx) y tablas Excel.</p>
+</div>
+<div class="flex items-center gap-1.5 pt-0.5">
+<span class="px-2 py-0.5 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-medium">ES</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-medium">EN</span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-medium">FR</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold ml-1">+24 idiomas</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 1: Escaneo y Captura Rápida -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Escaneo y OCR</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 modos</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- DNI Card -->
+<div class="tool-item group flex flex-col justify-between p-space-md rounded-2xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(15,23,42,0.04)] active:scale-[0.97] transition-all duration-200 cursor-pointer">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">badge</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container font-semibold text-on-surface-variant">2 caras</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-primary transition-colors mt-1">DNI / Tarjetas</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Ambas caras en una sola página tamaño real A4.</p>
+</div>
+<div class="mt-3 flex items-center text-primary font-label-sm text-label-sm font-semibold gap-0.5">
+<span>Abrir plantilla</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</div>
+</div>
+<!-- QR & Code Scanner -->
+<div class="tool-item group flex flex-col justify-between p-space-md rounded-2xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(15,23,42,0.04)] active:scale-[0.97] transition-all duration-200 cursor-pointer">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">qr_code_scanner</span>
+</div>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface group-hover:text-secondary transition-colors mt-1">QR y Barras</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Lectura ultra-rápida y exportación por lotes.</p>
+</div>
+<div class="mt-3 flex items-center text-secondary font-label-sm text-label-sm font-semibold gap-0.5">
+<span>Escanear</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Editar PDF -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Editar PDF</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">5 utilidades</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<!-- Unir PDF -->
+<div class="tool-item group flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-[0_2px_10px_rgba(15,23,42,0.03)] active:bg-surface-container-low transition-all duration-150 cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed-dim/40 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">call_merge</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Unir PDF</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Combina múltiples archivos en uno solo</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px] group-hover:text-primary transition-colors">navigate_next</span>
+</div>
+<!-- Dividir PDF -->
+<div class="tool-item group flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-[0_2px_10px_rgba(15,23,42,0.03)] active:bg-surface-container-low transition-all duration-150 cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">call_split</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Dividir PDF</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Extrae páginas sueltas o intervalos específicos</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px] group-hover:text-primary transition-colors">navigate_next</span>
+</div>
+<!-- Comprimir PDF (With Highlight Pill) -->
+<div class="tool-item group flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-[0_2px_10px_rgba(15,23,42,0.03)] active:bg-surface-container-low transition-all duration-150 cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">compress</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface">Comprimir PDF</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.2 rounded bg-tertiary-fixed text-on-tertiary-fixed font-bold">-70%</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Reduce tamaño sin perder legibilidad</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px] group-hover:text-secondary transition-colors">navigate_next</span>
+</div>
+<!-- Reordenar Páginas -->
+<div class="tool-item group flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-[0_2px_10px_rgba(15,23,42,0.03)] active:bg-surface-container-low transition-all duration-150 cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">grid_view</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Reordenar Páginas</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Rotar, mover o eliminar visualmente</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px] group-hover:text-primary transition-colors">navigate_next</span>
+</div>
+<!-- Firmar PDF (Tactile badge) -->
+<div class="tool-item group flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-[0_2px_10px_rgba(15,23,42,0.03)] active:bg-surface-container-low transition-all duration-150 cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">draw</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-lg text-label-lg text-on-surface">Firmar PDF</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.2 rounded-full bg-primary-fixed text-on-primary-fixed font-semibold">Táctil</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Añade tu rúbrica digital y sello oficial</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px] group-hover:text-primary transition-colors">navigate_next</span>
+</div>
+</div>
+</div>
+<!-- Section 3: Convertir Formatos -->
+<div class="flex flex-col gap-space-sm mb-2">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Convertir</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 conversores</span>
+</div>
+<div class="grid grid-cols-3 gap-2.5">
+<!-- PDF a Word -->
+<div class="tool-item group flex flex-col items-center text-center p-3 rounded-2xl bg-surface-container-lowest shadow-[0_2px_10px_rgba(15,23,42,0.03)] active:scale-95 transition-all duration-150 cursor-pointer">
+<div class="w-11 h-11 rounded-xl bg-primary-fixed flex items-center justify-center text-primary mb-2 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">description</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">PDF a Word</span>
+<span class="font-label-sm text-label-sm text-outline mt-0.5">Editable</span>
+</div>
+<!-- Imagen a PDF -->
+<div class="tool-item group flex flex-col items-center text-center p-3 rounded-2xl bg-surface-container-lowest shadow-[0_2px_10px_rgba(15,23,42,0.03)] active:scale-95 transition-all duration-150 cursor-pointer">
+<div class="w-11 h-11 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary mb-2 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">image</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Imagen a PDF</span>
+<span class="font-label-sm text-label-sm text-outline mt-0.5">JPG / PNG</span>
+</div>
+<!-- PDF a JPG -->
+<div class="tool-item group flex flex-col items-center text-center p-3 rounded-2xl bg-surface-container-lowest shadow-[0_2px_10px_rgba(15,23,42,0.03)] active:scale-95 transition-all duration-150 cursor-pointer">
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface mb-2 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[22px]">photo_library</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">PDF a JPG</span>
+<span class="font-label-sm text-label-sm text-outline mt-0.5">Alta calid.</span>
+</div>
+</div>
+</div>
+<!-- Interactive Search / Filter script + Active Pop-out Nav Link Enhancement -->
+<script>
+    // 1. Pop out Herramientas tab in bottom shell dynamically
+    (function highlightHerramientasTab() {
+      const activeNavClasses = [
+        "-translate-y-4",
+        "scale-105",
+        "bg-gradient-to-tr",
+        "from-primary",
+        "to-secondary-container",
+        "text-on-primary",
+        "shadow-[0_12px_24px_rgba(0,74,198,0.35)]",
+        "rounded-full",
+        "p-2.5",
+        "font-semibold",
+        "ring-4",
+        "ring-surface-container-lowest"
+      ];
+      
+      const links = document.querySelectorAll('nav a[data-path]');
+      links.forEach(link => {
+        if (link.getAttribute('data-path') === 'herramientas') {
+          link.classList.remove('text-on-surface-variant');
+          link.classList.add(...activeNavClasses);
+          const icon = link.querySelector('.material-symbols-outlined');
+          if (icon) {
+            icon.style.fontVariationSettings = "'FILL' 1";
+          }
+        }
+      });
+    })();
+
+    // 2. Real-time Search Filtering for Bento Grid Items
+    const searchInput = document.getElementById('toolSearchInput');
+    const clearBtn = document.getElementById('clearSearchBtn');
+    const toolItems = document.querySelectorAll('.tool-item');
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase().trim();
+        if (query.length > 0) {
+          clearBtn.classList.remove('hidden');
+          clearBtn.classList.add('flex');
+        } else {
+          clearBtn.classList.add('hidden');
+          clearBtn.classList.remove('flex');
+        }
+
+        toolItems.forEach(card => {
+          const text = card.textContent.toLowerCase();
+          if (text.includes(query)) {
+            card.style.display = '';
+            card.classList.add('animate-fadeIn');
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        clearBtn.classList.add('hidden');
+        clearBtn.classList.remove('flex');
+        toolItems.forEach(card => card.style.display = '');
+        searchInput.focus();
+      });
+    }
+  </script>
+</div></main><div class="fixed bottom-0 w-full z-50 pointer-events-none pb-safe"><div class="p-margin flex items-center justify-center"><nav class="pointer-events-auto w-full max-w-md h-16 rounded-[32px] bg-[#FFFFFF] shadow-[0_8px_28px_rgba(15,23,42,0.08)] px-3 flex items-center justify-around relative"><a aria-label="Inicio" class="flex items-center justify-center w-12 h-12 text-on-surface-variant transition-colors duration-200 hover:text-[#2563EB]" data-path="inicio" href="#"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'wght' 300;">home</span></a><a aria-current="page" aria-label="Herramientas" class="flex flex-col items-center justify-end pb-1.5 w-16 h-16 relative" data-path="herramientas" href="#"><div class="w-[52px] h-[52px] rounded-full bg-gradient-to-tr from-[#2563EB] to-[#06B6D4] flex items-center justify-center text-white shadow-[0_8px_20px_rgba(37,99,235,0.35)] -mt-7"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">grid_view</span></div><span class="text-[11px] font-bold text-[#2563EB] leading-none mt-1">Herramientas</span></a><a aria-label="Cámara" class="flex items-center justify-center w-12 h-12 text-on-surface-variant transition-colors duration-200 hover:text-[#2563EB]" data-path="camara" href="#"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'wght' 300;">photo_camera</span></a><a aria-label="Archivos" class="flex items-center justify-center w-12 h-12 text-on-surface-variant transition-colors duration-200 hover:text-[#2563EB]" data-path="archivos" href="#"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'wght' 300;">folder_open</span></a><a aria-label="Ajustes" class="flex items-center justify-center w-12 h-12 text-on-surface-variant transition-colors duration-200 hover:text-[#2563EB]" data-path="ajustes" href="#"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'wght' 300;">settings</span></a></nav></div></div>
+
+</body></html>

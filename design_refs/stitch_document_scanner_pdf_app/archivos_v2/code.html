@@ -1,0 +1,407 @@
+<!DOCTYPE html><html class="h-full bg-background" lang="es"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><title>DocScan V2</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-container": "#2563eb", "secondary-fixed-dim": "#4cd7f6", "background": "#f8f9fa", "on-surface-variant": "#434655", "surface-container": "#edeeef", "on-secondary-container": "#006172", "secondary": "#00687a", "primary-fixed-dim": "#b4c5ff", "primary-fixed": "#dbe1ff", "on-secondary": "#ffffff", "secondary-container": "#57dffe", "outline": "#737686", "on-primary-container": "#eeefff", "on-error-container": "#93000a", "secondary-fixed": "#acedff", "inverse-surface": "#2e3132", "tertiary-container": "#bc4800", "on-primary-fixed": "#00174b", "error": "#ba1a1a", "on-secondary-fixed": "#001f26", "on-tertiary-container": "#ffede6", "surface-container-high": "#e7e8e9", "on-background": "#191c1d", "inverse-primary": "#b4c5ff", "surface-container-highest": "#e1e3e4", "tertiary-fixed": "#ffdbcd", "on-tertiary": "#ffffff", "on-primary-fixed-variant": "#003ea8", "tertiary": "#943700", "error-container": "#ffdad6", "on-tertiary-fixed-variant": "#7d2d00", "on-tertiary-fixed": "#360f00", "primary": "#004ac6", "outline-variant": "#c3c6d7", "surface": "#f8f9fa", "on-secondary-fixed-variant": "#004e5c", "surface-bright": "#f8f9fa", "surface-variant": "#e1e3e4", "on-primary": "#ffffff", "on-surface": "#191c1d", "inverse-on-surface": "#f0f1f2", "surface-container-low": "#f3f4f5", "tertiary-fixed-dim": "#ffb596", "surface-tint": "#0053db", "surface-container-lowest": "#ffffff", "surface-dim": "#d9dadb", "on-error": "#ffffff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin": "1rem", "space-md": "1rem", "gutter": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-xl": "2rem", "space-lg": "1.5rem" }, fontFamily: { "headline-lg": ["Inter"], "display-sm-mobile": ["Inter"], "label-lg": ["Inter"], "headline-md": ["Inter"], "headline-sm": ["Inter"], "label-sm": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], "body-sm": ["Inter"], "display-sm": ["Inter"], "body-lg": ["Inter"] }, fontSize: { "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "display-sm-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "display-sm": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface min-h-full flex flex-col relative antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-[0_4px_12px_rgba(0,74,198,0.25)]"><span class="material-symbols-outlined text-[22px]">document_scanner</span></div><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">DocScan</span><span class="font-label-sm text-label-sm text-primary font-bold px-1.5 py-0.5 rounded-full bg-primary-fixed leading-none">V2</span></div><div class="flex items-center gap-1 mt-0.5"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-0.5"><span class="material-symbols-outlined text-[13px] text-secondary">cloud_done</span> Sincronizado</span></div></div></div><div class="flex items-center gap-space-sm"><button aria-label="Buscar" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-[0_2px_6px_rgba(0,74,198,0.2)]"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin pb-6 gap-space-lg">
+<!-- Control Header & Quick Actions -->
+<section class="flex flex-col gap-space-sm pt-2">
+<div class="flex items-center justify-between">
+<div class="flex items-baseline gap-space-xs">
+<h1 class="font-display-sm-mobile text-display-sm-mobile text-on-surface tracking-tight">Archivos</h1>
+<span class="font-label-md text-label-md px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-semibold">48 docs</span>
+</div>
+<!-- Action: New Folder -->
+<button class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-lg text-label-lg shadow-md shadow-primary/20 hover:brightness-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">create_new_folder</span>
+<span>Nueva carpeta</span>
+</button>
+</div>
+<!-- Filter & Layout Switcher Bar -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-space-xs">
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-colors active:scale-95" id="sortPillBtn">
+<span class="material-symbols-outlined text-[16px] text-primary">swap_vert</span>
+<span id="sortLabel">Tamaño</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">arrow_drop_down</span>
+</button>
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[15px]">filter_list</span>
+<span>Filtros</span>
+</button>
+</div>
+<!-- View Switcher Toggle -->
+<div class="flex items-center p-0.5 rounded-xl bg-surface-container-high">
+<button aria-label="Vista cuadrícula" class="w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-all" id="viewGridBtn">
+<span class="material-symbols-outlined text-[18px]">grid_view</span>
+</button>
+<button aria-label="Vista lista" class="w-8 h-8 rounded-lg flex items-center justify-center bg-surface-container-lowest text-primary shadow-sm transition-all" id="viewListBtn">
+<span class="material-symbols-outlined text-[18px]">view_agenda</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Storage Gauge Frosted Card -->
+<section class="relative overflow-hidden rounded-2xl bg-surface-container-lowest p-space-md shadow-sm">
+<div class="absolute -right-10 -bottom-10 w-36 h-36 rounded-full bg-gradient-to-br from-secondary-container/20 to-primary-container/10 blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between relative z-10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">hard_drive_2</span>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase tracking-wider font-semibold">Almacenamiento Local</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">3.2 GB</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">de 15 GB • 21%</span>
+</div>
+</div>
+</div>
+<button class="flex items-center gap-1 text-primary font-label-md text-label-md hover:underline active:scale-95 transition-transform">
+<span>Optimizar</span>
+<span class="material-symbols-outlined text-[14px]">auto_fix_high</span>
+</button>
+</div>
+<!-- Progress Track with Neon Cyan Tip -->
+<div class="relative w-full h-2.5 rounded-full bg-surface-container-highest mt-4 overflow-hidden">
+<div class="h-full rounded-full bg-gradient-to-r from-primary via-primary-container to-secondary-container relative" style="width: 21%;">
+<!-- Neon cyan leading glowing pulse -->
+<span class="absolute right-0 top-0 bottom-0 w-2 rounded-full bg-secondary-fixed shadow-[0_0_8px_#57dffe]"></span>
+</div>
+</div>
+<!-- Mini stats under track -->
+<div class="flex items-center justify-between mt-2.5 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>PDFs (2.8 GB)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span>Imágenes (0.4 GB)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-surface-container-highest"></span>
+<span>Libre (11.8 GB)</span>
+</div>
+</div>
+</section>
+<!-- 3D-Layered Folders Grid -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">folder_copy</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Carpetas Clave</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 grupos</span>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<!-- Folder 1: Universidad (Indigo / Blue Tab) -->
+<div class="relative group cursor-pointer active:scale-[0.98] transition-all">
+<!-- Back Tab Layer -->
+<div class="w-20 h-5 rounded-t-xl bg-primary ml-3 flex items-center px-2">
+<span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span>
+</div>
+<!-- Peeking Document Sheet -->
+<div class="absolute top-2 left-6 right-6 h-12 bg-surface-container-lowest rounded-md shadow-sm transform -rotate-2 flex flex-col p-1.5 gap-1 overflow-hidden pointer-events-none z-10 transition-transform group-hover:-translate-y-1">
+<div class="w-8 h-1 rounded bg-outline-variant"></div>
+<div class="w-12 h-1 rounded bg-surface-container-high"></div>
+<div class="w-10 h-1 rounded bg-surface-container-high"></div>
+<span class="material-symbols-outlined text-primary text-[10px] self-end mt-auto">school</span>
+</div>
+<!-- Folder Front Envelope -->
+<div class="relative z-20 rounded-2xl bg-surface-container-lowest p-space-md shadow-md flex flex-col justify-between h-36">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary shadow-inner">
+<span class="material-symbols-outlined text-[22px]">menu_book</span>
+</div>
+<button class="w-7 h-7 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold truncate">Universidad</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span>14 archivos</span>
+<span>•</span>
+<span class="text-primary font-medium">840 MB</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Folder 2: Facturas (Cyan / Teal Tab) -->
+<div class="relative group cursor-pointer active:scale-[0.98] transition-all">
+<!-- Back Tab Layer -->
+<div class="w-20 h-5 rounded-t-xl bg-secondary ml-3 flex items-center px-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed"></span>
+</div>
+<!-- Peeking Document Sheet: Receipt graphic -->
+<div class="absolute top-2 left-6 right-6 h-12 bg-surface-container-lowest rounded-md shadow-sm transform rotate-3 flex flex-col p-1.5 gap-0.5 overflow-hidden pointer-events-none z-10 transition-transform group-hover:-translate-y-1">
+<div class="flex justify-between items-center">
+<div class="w-6 h-1 rounded bg-secondary"></div>
+<div class="w-3 h-1 rounded bg-outline-variant"></div>
+</div>
+<div class="w-full border-t border-dotted border-outline-variant my-0.5"></div>
+<div class="w-8 h-1 rounded bg-surface-container-high"></div>
+<div class="w-5 h-1 rounded bg-secondary-container mt-auto"></div>
+</div>
+<!-- Folder Front Envelope -->
+<div class="relative z-20 rounded-2xl bg-surface-container-lowest p-space-md shadow-md flex flex-col justify-between h-36">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shadow-inner">
+<span class="material-symbols-outlined text-[22px]">receipt_long</span>
+</div>
+<button class="w-7 h-7 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold truncate">Facturas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span>8 archivos</span>
+<span>•</span>
+<span class="text-secondary font-medium">120 MB</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Folder 3: Personal (Warm Coral / Rose Tab) -->
+<div class="relative group cursor-pointer active:scale-[0.98] transition-all">
+<!-- Back Tab Layer -->
+<div class="w-20 h-5 rounded-t-xl bg-tertiary ml-3 flex items-center px-2">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed"></span>
+</div>
+<!-- Peeking Document Sheet: Contract mini -->
+<div class="absolute top-2 left-6 right-6 h-12 bg-surface-container-lowest rounded-md shadow-sm transform -rotate-1 flex flex-col p-1.5 gap-1 overflow-hidden pointer-events-none z-10 transition-transform group-hover:-translate-y-1">
+<div class="w-7 h-1 rounded bg-tertiary"></div>
+<div class="w-11 h-1 rounded bg-surface-container-high"></div>
+<div class="flex items-center gap-1 mt-auto">
+<span class="material-symbols-outlined text-tertiary text-[9px]">draw</span>
+<div class="w-6 h-0.5 rounded bg-tertiary-fixed-dim"></div>
+</div>
+</div>
+<!-- Folder Front Envelope -->
+<div class="relative z-20 rounded-2xl bg-surface-container-lowest p-space-md shadow-md flex flex-col justify-between h-36">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed shadow-inner">
+<span class="material-symbols-outlined text-[22px]">badge</span>
+</div>
+<button class="w-7 h-7 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold truncate">Personal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span>21 archivos</span>
+<span>•</span>
+<span class="text-tertiary font-medium">1.6 GB</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Folder 4: Trámites (Amber / Orange Tab) -->
+<div class="relative group cursor-pointer active:scale-[0.98] transition-all">
+<!-- Back Tab Layer -->
+<div class="w-20 h-5 rounded-t-xl bg-tertiary-container ml-3 flex items-center px-2">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+</div>
+<!-- Peeking Document Sheet: Stamp Graphic -->
+<div class="absolute top-2 left-6 right-6 h-12 bg-surface-container-lowest rounded-md shadow-sm transform rotate-2 flex flex-col p-1.5 gap-1 overflow-hidden pointer-events-none z-10 transition-transform group-hover:-translate-y-1">
+<div class="w-9 h-1 rounded bg-outline"></div>
+<div class="w-7 h-1 rounded bg-surface-container-high"></div>
+<div class="w-5 h-5 rounded-full bg-tertiary-fixed flex items-center justify-center self-end mt-auto">
+<span class="material-symbols-outlined text-tertiary text-[10px]">verified</span>
+</div>
+</div>
+<!-- Folder Front Envelope -->
+<div class="relative z-20 rounded-2xl bg-surface-container-lowest p-space-md shadow-md flex flex-col justify-between h-36">
+<div class="flex items-start justify-between">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary shadow-inner">
+<span class="material-symbols-outlined text-[22px]">gavel</span>
+</div>
+<button class="w-7 h-7 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[16px]">more_vert</span>
+</button>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold truncate">Trámites</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span>5 archivos</span>
+<span>•</span>
+<span class="text-tertiary font-medium">320 MB</span>
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section "Sin clasificar" (Uncategorized Files) -->
+<section class="flex flex-col gap-space-sm mt-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">mark_email_unread</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold">Sin clasificar</h2>
+</div>
+<button class="text-primary font-label-md text-label-md hover:underline flex items-center gap-0.5">
+<span>Organizar todo</span>
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+</button>
+</div>
+<!-- Document Items List -->
+<div class="flex flex-col gap-space-sm">
+<!-- File Item 1: Recibo_Supermercado.pdf -->
+<article class="flex items-center gap-3 p-3 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow active:scale-[0.99] cursor-pointer">
+<!-- Thumbnail with photo preview -->
+<div class="relative w-14 h-18 rounded-xl overflow-hidden bg-surface-container flex-shrink-0 flex items-center justify-center shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A macro shot of a printed paper supermarket grocery store invoice receipt lying on an office desk, sharp typography, soft diffused natural daylight, high detail, modern clean composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJBJxT7L0cBDfWdMyVQ5wprG0A6yE75_FQF8phl9xHNb6zGdwqYSli2FCEn01Bt49yLQEuE7V4jM8nWNsPJSakVXaZ2pA4eEPQEX-k9u1qRAZD0AswNEPflqG-YE_fJ6vGgJz30anhcHSe9GNyRVy300itlmcXIxBP8T3FE776VV2GxaZbB--d7m7mfYHW-tx0KI-v3djFlazkD1F8Vo-Nlik-zMXjK8Fy7mm9gOs">
+<span class="absolute bottom-1 right-1 font-label-sm text-[9px] px-1 py-0.2 bg-primary text-on-primary rounded font-bold leading-tight uppercase">PDF</span>
+</div>
+<!-- Meta -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold truncate">Recibo_Supermercado.pdf</h4>
+</div>
+<div class="flex items-center gap-2 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant">12 abr 2025</span>
+<span>•</span>
+<span>1.4 MB</span>
+<span>•</span>
+<span class="flex items-center gap-0.5 text-secondary">
+<span class="material-symbols-outlined text-[12px]">search_insights</span> OCR
+            </span>
+</div>
+</div>
+<!-- Quick Action Menu -->
+<div class="flex items-center gap-1">
+<button aria-label="Compartir" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</button>
+<button aria-label="Opciones" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</article>
+<!-- File Item 2: Notas_Reunion_Abril.pdf -->
+<article class="flex items-center gap-3 p-3 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow active:scale-[0.99] cursor-pointer">
+<!-- Thumbnail with photo preview -->
+<div class="relative w-14 h-18 rounded-xl overflow-hidden bg-surface-container flex-shrink-0 flex items-center justify-center shadow-inner">
+<img class="w-full h-full object-cover" data-alt="A top-down capture of a lined spiral notebook sheet filled with handwritten project meeting notes, sketch diagrams, blue pen ink, clean corporate aesthetic, bright studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWX1JggFg4YAxJR1K0Q0-Nh6_HKSMmEK2nH2uyyhlhOuyTBdjKW05cOn8ZmkDOmrPPpzemuP3HjhsCy2NeuxpT3G9KqZAx4Ykc60iI5yaaNBPh3R20ABbhhws9My1XkalSylmSfHpY6avxSiuGT2F99IZgeXYK02DalHGefDvaDEm5d3t_Expy0J-HLnPd1V7I9KNSnPo1089tbsbg6rIrxSWiUv42Kt5hDCfsacM">
+<span class="absolute bottom-1 right-1 font-label-sm text-[9px] px-1 py-0.2 bg-primary text-on-primary rounded font-bold leading-tight uppercase">PDF</span>
+</div>
+<!-- Meta -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold truncate">Notas_Reunion_Abril.pdf</h4>
+</div>
+<div class="flex items-center gap-2 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant">10 abr 2025</span>
+<span>•</span>
+<span>3.8 MB</span>
+<span>•</span>
+<span class="flex items-center gap-0.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[12px]">pages</span> 4 págs
+            </span>
+</div>
+</div>
+<!-- Quick Action Menu -->
+<div class="flex items-center gap-1">
+<button aria-label="Compartir" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</button>
+<button aria-label="Opciones" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</article>
+<!-- File Item 3: Contrato_Alquiler_2025.pdf -->
+<article class="flex items-center gap-3 p-3 rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow active:scale-[0.99] cursor-pointer">
+<!-- Thumbnail with photo preview -->
+<div class="relative w-14 h-18 rounded-xl overflow-hidden bg-surface-container flex-shrink-0 flex items-center justify-center shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Official real estate rental contract legal document lying flat on white wood table, visible blue ink signature and official circular wax stamp seal, professional sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlaAEaTUx0rwwTnMKmd6g-dSqHUliZEu3TQe7uKYj-zHpg2ZFmCHYo61CMjIu_sSODC7zopOy2LS0i0jMJ8koE7A-AMnxvyGHISdJbV4UIaauQILwVaDzwv_pgAolO2J1yb59VP6UcZlo_xwHNs_YpmUJaIQ9ORBkDN3NlRWPCuVWWB0zJmUWQnhE7HE-wywniJmBJHc6KwyM7HBLtwc_HQXrBzXIaZjOM38dp1pk">
+<span class="absolute bottom-1 right-1 font-label-sm text-[9px] px-1 py-0.2 bg-primary text-on-primary rounded font-bold leading-tight uppercase">PDF</span>
+</div>
+<!-- Meta -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<h4 class="font-body-lg text-body-lg text-on-surface font-semibold truncate">Contrato_Alquiler_2025.pdf</h4>
+<span class="material-symbols-outlined text-secondary text-[16px]">verified</span>
+</div>
+<div class="flex items-center gap-2 mt-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-label-sm text-label-sm text-on-surface-variant">08 abr 2025</span>
+<span>•</span>
+<span>2.1 MB</span>
+<span>•</span>
+<span class="flex items-center gap-0.5 text-tertiary">
+<span class="material-symbols-outlined text-[12px]">lock</span> Firmado
+            </span>
+</div>
+</div>
+<!-- Quick Action Menu -->
+<div class="flex items-center gap-1">
+<button aria-label="Compartir" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</button>
+<button aria-label="Opciones" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</article>
+</div>
+</section>
+</div>
+<script>
+  // Dynamic Tab highlight script targeting the Shell bottom nav
+  (function initActiveTab() {
+    const archivosTab = document.querySelector('nav a[data-path="archivos"]');
+    if (archivosTab) {
+      // Apply pop-out -16px style with vibrant gradient circle
+      archivosTab.classList.remove('text-on-surface-variant');
+      archivosTab.classList.add(
+        '-translate-y-4',
+        'scale-105',
+        'bg-gradient-to-tr',
+        'from-primary',
+        'to-secondary-container',
+        'text-on-primary',
+        'shadow-[0_12px_24px_rgba(0,74,198,0.4)]',
+        'rounded-full',
+        'p-2.5',
+        'ring-4',
+        'ring-surface-container-lowest'
+      );
+      const icon = archivosTab.querySelector('.material-symbols-outlined');
+      if (icon) {
+        icon.style.fontVariationSettings = "'FILL' 1";
+      }
+    }
+
+    // View toggle state micro-interaction
+    const gridBtn = document.getElementById('viewGridBtn');
+    const listBtn = document.getElementById('viewListBtn');
+    if (gridBtn && listBtn) {
+      gridBtn.addEventListener('click', () => {
+        gridBtn.className = 'w-8 h-8 rounded-lg flex items-center justify-center bg-surface-container-lowest text-primary shadow-sm transition-all';
+        listBtn.className = 'w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-all';
+      });
+      listBtn.addEventListener('click', () => {
+        listBtn.className = 'w-8 h-8 rounded-lg flex items-center justify-center bg-surface-container-lowest text-primary shadow-sm transition-all';
+        gridBtn.className = 'w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-all';
+      });
+    }
+
+    // Sort pill cycling interaction
+    const sortBtn = document.getElementById('sortPillBtn');
+    const sortLabel = document.getElementById('sortLabel');
+    const sorts = ['Recientes', 'Nombre (A-Z)', 'Tamaño', 'Fecha'];
+    let sortIdx = 0;
+    if (sortBtn && sortLabel) {
+      sortBtn.addEventListener('click', () => {
+        sortIdx = (sortIdx + 1) % sorts.length;
+        sortLabel.textContent = sorts[sortIdx];
+      });
+    }
+  })();
+</script></main><div class="fixed bottom-0 w-full z-50 pointer-events-none pb-safe"><div class="p-margin flex items-center justify-center"><nav class="pointer-events-auto w-full max-w-md h-[64px] rounded-[32px] bg-[#FFFFFF] shadow-[0_8px_24px_rgba(15,23,42,0.08)] px-2 flex items-center justify-around relative"><a class="flex items-center justify-center w-12 h-12 text-on-surface-variant transition-colors hover:text-primary" data-path="inicio" href="#" aria-label="Inicio"><span class="material-symbols-outlined text-[24px]">home</span></a><a class="flex items-center justify-center w-12 h-12 text-on-surface-variant transition-colors hover:text-primary" data-path="herramientas" href="#" aria-label="Herramientas"><span class="material-symbols-outlined text-[24px]">grid_view</span></a><a class="flex items-center justify-center w-12 h-12 text-on-surface-variant transition-colors hover:text-primary" data-path="camara" href="#" aria-label="Cámara"><span class="material-symbols-outlined text-[24px]">photo_camera</span></a><a aria-current="page" class="flex flex-col items-center justify-end h-full pb-1.5 relative" data-path="archivos" href="#"><div class="w-[52px] h-[52px] rounded-full flex items-center justify-center text-white shadow-[0_8px_18px_rgba(37,99,235,0.35)] -mt-7" style="background: linear-gradient(135deg, #2563EB, #06B6D4);"><span class="material-symbols-outlined text-[24px]">folder_open</span></div><span class="text-[11px] font-bold text-[#2563EB] leading-none mt-1">Archivos</span></a><a class="flex items-center justify-center w-12 h-12 text-on-surface-variant transition-colors hover:text-primary" data-path="ajustes" href="#" aria-label="Ajustes"><span class="material-symbols-outlined text-[24px]">settings</span></a></nav></div></div>
+
+</body></html>
